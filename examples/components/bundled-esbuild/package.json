@@ -23,8 +23,8 @@
   "devDependencies": {
     "@bytecodealliance/jco": "^1.42.0",
     "@types/jsonpath": "^0.2.4",
-    "@types/node": "^26.6.6",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^5.1.2",
     "esbuild": "^0.28.2",
     "rimraf": "^6.1.4",
     "typescript": "^6.0.3",
@@ -32,7 +32,7 @@
   },
   "dependencies": {
     "fast-xml-parser": "^5.12.1",
-    "remeda": "^2.62.0"
+    "remeda": "^2.62.4"
   },
   "overrides": {
     "nodemon": {
