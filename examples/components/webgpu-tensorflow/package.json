@@ -15,6 +15,7 @@
     "component"
   ],
   "overrides": {
-    "minimatch": "^11.0.2"
+    "@bytecodealliance/weval": "https://codeload.github.com/vados-cosmonic/weval/tar.gz/95a4db227c249e928f817c06df63770a0d3d51df",
+    "minimatch": "^11.0.10"
   }
 }
