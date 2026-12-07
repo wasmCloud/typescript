@@ -23,8 +23,8 @@
     "axios": "^1.21.1"
   },
   "devDependencies": {
-    "@bytecodealliance/componentize-js": "^0.23.0",
-    "@bytecodealliance/jco": "^1.42.0",
+    "@bytecodealliance/componentize-js": "^0.24.0",
+    "@bytecodealliance/jco": "^1.43.0",
     "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.1.2",
     "rimraf": "^6.1.4",

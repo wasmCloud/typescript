@@ -21,7 +21,7 @@
   "author": "",
   "license": "Apache-2.0",
   "devDependencies": {
-    "@bytecodealliance/jco": "^1.42.0",
+    "@bytecodealliance/jco": "^1.43.0",
     "@types/jsonpath": "^0.2.4",
     "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.1.2",
