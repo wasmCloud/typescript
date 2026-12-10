@@ -20,8 +20,8 @@
   "author": "",
   "license": "Apache-2.0",
   "devDependencies": {
-    "@bytecodealliance/jco": "^1.42.0",
-    "@rslib/core": "^1.0.7",
+    "@bytecodealliance/jco": "^1.43.0",
+    "@rslib/core": "^1.1.0",
     "@types/jsonpath": "^0.2.4",
     "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.1.2",
