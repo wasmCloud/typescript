@@ -18,8 +18,8 @@
   "author": "",
   "license": "Apache-2.0",
   "devDependencies": {
-    "@bytecodealliance/jco": "^1.42.0",
-    "@types/node": "^26.6.11",
+    "@bytecodealliance/jco": "^1.43.0",
+    "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
     "nodemon": "^3.1.14",
     "rimraf": "^6.1.4",
