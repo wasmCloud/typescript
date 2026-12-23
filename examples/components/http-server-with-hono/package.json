@@ -16,7 +16,7 @@
     "test": "vitest run --coverage"
   },
   "dependencies": {
-    "hono": "^4.13.23"
+    "hono": "^4.13.26"
   },
   "devDependencies": {
     "@bytecodealliance/jco": "^1.42.0",
