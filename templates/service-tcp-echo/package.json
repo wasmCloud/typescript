@@ -6,7 +6,6 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "postinstall": "patch-package",
     "setup:wit": "npm run setup:wit --workspace=service && npm run setup:wit --workspace=component",
     "build": "npm run build --workspace=service && npm run build --workspace=component",
     "dev": "nodemon",
@@ -17,9 +16,8 @@
     "component"
   ],
   "devDependencies": {
-    "@bytecodealliance/componentize-js": "^0.23.0",
-    "nodemon": "^3.1.9",
-    "patch-package": "^8.0.1"
+    "@bytecodealliance/componentize-js": "^0.25.1",
+    "nodemon": "^3.1.9"
   },
   "overrides": {
     "@bytecodealliance/weval": "https://codeload.github.com/vados-cosmonic/weval/tar.gz/95a4db227c249e928f817c06df63770a0d3d51df",
