@@ -96,6 +96,7 @@ and the release job, which only a trusted dispatch on `main` can start.
 - Checkouts don't persist credentials.
 - Every action and reusable workflow is pinned to a full commit SHA,
   except the OSPS Baseline publishing workflow, which grc.store requires by tag.
+  A job checks the commit that tag resolved to before the publishing job runs.
 - Untrusted values reach shell steps through environment variables, not `${{ }}` expansion.
 - zizmor and CodeQL audit the workflows on every pull request.
 
