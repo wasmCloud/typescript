@@ -34,12 +34,12 @@ Both workloads run in the same wasmCloud host process and communicate over an **
 ## Prerequisites
 
 - [Wasm Shell (`wash`)](https://wasmcloud.com/docs/installation)
-- Node.js ≥ 20 and npm ≥ 10
+- Node.js ≥ 22.12 and npm ≥ 10
 
 ## Quick start
 
 ```bash
-# Install dependencies (applies the componentize-js patch)
+# Install dependencies
 npm install
 
 # Start the development server (builds, deploys, watches for changes)
@@ -63,7 +63,6 @@ curl http://localhost:8000/
 service-tcp-echo/
 ├── .wash/config.yaml        # wash project config (build + dev commands)
 ├── nodemon.json             # dev file-watch config
-├── patches/                 # patch-package fixes (see Build internals)
 ├── package.json             # npm workspace root
 │
 ├── service/                 # TCP word-count server
@@ -99,16 +98,6 @@ The root `package.json` defines two npm workspaces (`service` and `component`). 
 npm run build          # builds service.wasm and component.wasm
 npm run setup:wit      # fetches WIT deps and generates TypeScript types
 ```
-
-### Patched componentize-js
-
-Building wasi:sockets components requires a fix to `@bytecodealliance/componentize-js`. The spidermonkey-embedding-splicer does not generate a JavaScript class for WIT resource types declared in method-less interfaces (such as `wasi:sockets/network`). Without the class, `instanceNetwork()` and socket operations throw a `ReferenceError` at runtime.
-
-The patch at `patches/@bytecodealliance+componentize-js+0.23.0.patch` injects the missing class definitions after scanning for finalization registries that have no matching class. It runs automatically via `patch-package` during `npm install`.
-
-`jco componentize` uses this patched copy because `@bytecodealliance/jco` and the root `package.json` require the same `@bytecodealliance/componentize-js` version range, so npm installs only one copy. Keep the two ranges in sync: if they diverge, jco gets its own unpatched copy.
-
-TODO: The fix is merged upstream ([ComponentizeJS#357](https://github.com/bytecodealliance/ComponentizeJS/pull/357)) but not yet released. Once a componentize-js release includes it, remove the patch, `patch-package` and the `postinstall` script.
 
 ### `.wash/config.yaml` anchors
 
