@@ -1,4 +1,4 @@
-// Stands in for `@wasi-gfx/js-webgpu/globals`,
+// Stands in for `@wasi-gfx/js-webgpu/globals/webgpu`,
 // which defines the WebGPU classes on top of wasi:webgpu.
 // Only GPUAdapter is needed: the stylizer patches its requestDevice.
 
@@ -13,6 +13,6 @@ class FakeGPUAdapter {
   }
 }
 
-export function declareGlobals(): void {
+export function declareWebgpuGlobals(): void {
   Object.assign(globalThis, { GPUAdapter: FakeGPUAdapter });
 }

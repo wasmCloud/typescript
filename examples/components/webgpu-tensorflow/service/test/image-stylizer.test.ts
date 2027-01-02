@@ -16,7 +16,7 @@ vi.mock('@tensorflow/tfjs', async (importOriginal) => {
   };
 });
 vi.mock('@tensorflow/tfjs-backend-webgpu', () => import('./fakes/tfjs-backend-webgpu'));
-vi.mock('@wasi-gfx/js-webgpu/globals', () => import('./fakes/js-webgpu-globals'));
+vi.mock('@wasi-gfx/js-webgpu/globals/webgpu', () => import('./fakes/js-webgpu-globals'));
 
 interface LoadedModel {
   artifacts: tf.io.ModelArtifacts;

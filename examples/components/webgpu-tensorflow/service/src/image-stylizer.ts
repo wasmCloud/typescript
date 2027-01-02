@@ -1,5 +1,5 @@
 import '../polyfill.js';
-import { declareGlobals } from '@wasi-gfx/js-webgpu/globals';
+import { declareWebgpuGlobals } from '@wasi-gfx/js-webgpu/globals/webgpu';
 
 import jpeg from 'jpeg-js';
 import * as tf from '@tensorflow/tfjs';
@@ -56,7 +56,7 @@ export class Stylizer {
   }
 
   public static async initialize(): Promise<Stylizer> {
-    declareGlobals();
+    declareWebgpuGlobals();
     setWashOverrides();
 
     await tf.setBackend(BACKEND);
