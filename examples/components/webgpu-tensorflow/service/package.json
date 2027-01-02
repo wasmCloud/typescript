@@ -20,7 +20,7 @@
   "dependencies": {
     "@tensorflow/tfjs": "^4.22.0",
     "@tensorflow/tfjs-backend-webgpu": "^4.22.0",
-    "@wasi-gfx/js-webgpu": "^0.5.1",
+    "@wasi-gfx/js-webgpu": "^0.5.2",
     "jpeg-js": "^0.4.4"
   },
   "devDependencies": {
@@ -30,8 +30,8 @@
     "@rollup/plugin-url": "^8.1.0",
     "@vitest/coverage-v8": "^5.1.2",
     "rimraf": "^6.1.6",
-    "rolldown": "^1.5.1",
-    "typescript": "^6.0.3",
+    "rolldown": "^1.6.0",
+    "typescript": "^7.1.2",
     "unenv": "2.0.0-rc.25",
     "vitest": "^5.1.0"
   }
