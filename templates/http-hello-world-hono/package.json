@@ -21,15 +21,15 @@
   "license": "Apache-2.0",
   "dependencies": {
     "@bytecodealliance/jco-std": "^0.12.3",
-    "hono": "^5.0.3"
+    "hono": "^5.0.5"
   },
   "devDependencies": {
     "@bytecodealliance/jco": "^1.44.0",
     "@vitest/coverage-v8": "^5.1.2",
     "nodemon": "^3.1.14",
     "rimraf": "^6.1.6",
-    "rolldown": "^1.5.1",
-    "typescript": "^6.0.3",
+    "rolldown": "^1.6.0",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.0"
   },
   "overrides": {
